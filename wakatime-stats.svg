@@ -14,20 +14,20 @@
   <text x="24" y="53" class="subtitle">WakaTime · last 7 days</text>
     <text x="24" y="92" class="language">Go</text>
     <rect x="190" y="81" width="260" height="8" rx="4" class="track" />
-    <rect x="190" y="81" width="241.5" height="8" rx="4" class="bar" />
-    <text x="536" y="92" text-anchor="end" class="stats">23 hrs 7 mins · 92.9%</text>
+    <rect x="190" y="81" width="240.1" height="8" rx="4" class="bar" />
+    <text x="536" y="92" text-anchor="end" class="stats">22 hrs 49 mins · 92.4%</text>
     <text x="24" y="124" class="language">Protocol Buffer</text>
     <rect x="190" y="113" width="260" height="8" rx="4" class="track" />
-    <rect x="190" y="113" width="11.2" height="8" rx="4" class="bar" />
-    <text x="536" y="124" text-anchor="end" class="stats">1 hr 4 mins · 4.3%</text>
+    <rect x="190" y="113" width="13.1" height="8" rx="4" class="bar" />
+    <text x="536" y="124" text-anchor="end" class="stats">1 hr 14 mins · 5.0%</text>
     <text x="24" y="156" class="language">Markdown</text>
     <rect x="190" y="145" width="260" height="8" rx="4" class="track" />
-    <rect x="190" y="145" width="4.7" height="8" rx="4" class="bar" />
-    <text x="536" y="156" text-anchor="end" class="stats">26 mins · 1.8%</text>
+    <rect x="190" y="145" width="4.3" height="8" rx="4" class="bar" />
+    <text x="536" y="156" text-anchor="end" class="stats">24 mins · 1.7%</text>
     <text x="24" y="188" class="language">Makefile</text>
     <rect x="190" y="177" width="260" height="8" rx="4" class="track" />
     <rect x="190" y="177" width="2.0" height="8" rx="4" class="bar" />
-    <text x="536" y="188" text-anchor="end" class="stats">6 mins · 0.5%</text>
+    <text x="536" y="188" text-anchor="end" class="stats">5 mins · 0.4%</text>
     <text x="24" y="220" class="language">Lua</text>
     <rect x="190" y="209" width="260" height="8" rx="4" class="track" />
     <rect x="190" y="209" width="2.0" height="8" rx="4" class="bar" />
