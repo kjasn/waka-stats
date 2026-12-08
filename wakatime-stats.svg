@@ -14,35 +14,35 @@
   <text x="24" y="53" class="subtitle">WakaTime · last 7 days</text>
     <text x="24" y="92" class="language">Go</text>
     <rect x="190" y="81" width="260" height="8" rx="4" class="track" />
-    <rect x="190" y="81" width="240.1" height="8" rx="4" class="bar" />
-    <text x="536" y="92" text-anchor="end" class="stats">22 hrs 49 mins · 92.4%</text>
+    <rect x="190" y="81" width="215.2" height="8" rx="4" class="bar" />
+    <text x="536" y="92" text-anchor="end" class="stats">20 hrs 10 mins · 82.8%</text>
     <text x="24" y="124" class="language">Protocol Buffer</text>
     <rect x="190" y="113" width="260" height="8" rx="4" class="track" />
-    <rect x="190" y="113" width="13.1" height="8" rx="4" class="bar" />
-    <text x="536" y="124" text-anchor="end" class="stats">1 hr 14 mins · 5.0%</text>
-    <text x="24" y="156" class="language">Markdown</text>
+    <rect x="190" y="113" width="14.9" height="8" rx="4" class="bar" />
+    <text x="536" y="124" text-anchor="end" class="stats">1 hr 23 mins · 5.7%</text>
+    <text x="24" y="156" class="language">TypeScript</text>
     <rect x="190" y="145" width="260" height="8" rx="4" class="track" />
-    <rect x="190" y="145" width="4.3" height="8" rx="4" class="bar" />
-    <text x="536" y="156" text-anchor="end" class="stats">24 mins · 1.7%</text>
-    <text x="24" y="188" class="language">Makefile</text>
+    <rect x="190" y="145" width="8.6" height="8" rx="4" class="bar" />
+    <text x="536" y="156" text-anchor="end" class="stats">48 mins · 3.3%</text>
+    <text x="24" y="188" class="language">Markdown</text>
     <rect x="190" y="177" width="260" height="8" rx="4" class="track" />
-    <rect x="190" y="177" width="2.0" height="8" rx="4" class="bar" />
-    <text x="536" y="188" text-anchor="end" class="stats">5 mins · 0.4%</text>
-    <text x="24" y="220" class="language">Lua</text>
+    <rect x="190" y="177" width="7.7" height="8" rx="4" class="bar" />
+    <text x="536" y="188" text-anchor="end" class="stats">43 mins · 3.0%</text>
+    <text x="24" y="220" class="language">CSS</text>
     <rect x="190" y="209" width="260" height="8" rx="4" class="track" />
-    <rect x="190" y="209" width="2.0" height="8" rx="4" class="bar" />
-    <text x="536" y="220" text-anchor="end" class="stats">3 mins · 0.3%</text>
-    <text x="24" y="252" class="language">YAML</text>
+    <rect x="190" y="209" width="7.2" height="8" rx="4" class="bar" />
+    <text x="536" y="220" text-anchor="end" class="stats">40 mins · 2.8%</text>
+    <text x="24" y="252" class="language">JavaScript</text>
     <rect x="190" y="241" width="260" height="8" rx="4" class="track" />
-    <rect x="190" y="241" width="2.0" height="8" rx="4" class="bar" />
-    <text x="536" y="252" text-anchor="end" class="stats">1 min · 0.1%</text>
-    <text x="24" y="284" class="language">sh</text>
+    <rect x="190" y="241" width="2.5" height="8" rx="4" class="bar" />
+    <text x="536" y="252" text-anchor="end" class="stats">14 mins · 1.0%</text>
+    <text x="24" y="284" class="language">gitignore</text>
     <rect x="190" y="273" width="260" height="8" rx="4" class="track" />
     <rect x="190" y="273" width="2.0" height="8" rx="4" class="bar" />
-    <text x="536" y="284" text-anchor="end" class="stats">1 min · 0.1%</text>
-    <text x="24" y="316" class="language">gitignore</text>
+    <text x="536" y="284" text-anchor="end" class="stats">5 mins · 0.4%</text>
+    <text x="24" y="316" class="language">HTML</text>
     <rect x="190" y="305" width="260" height="8" rx="4" class="track" />
     <rect x="190" y="305" width="2.0" height="8" rx="4" class="bar" />
-    <text x="536" y="316" text-anchor="end" class="stats">0 secs · 0.1%</text>
+    <text x="536" y="316" text-anchor="end" class="stats">4 mins · 0.3%</text>
   <text x="24" y="348" class="subtitle">Generated from WakaTime</text>
 </svg>
