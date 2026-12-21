@@ -14,8 +14,8 @@
   <text x="24" y="53" class="subtitle">WakaTime · last 7 days</text>
     <text x="24" y="92" class="language">Go</text>
     <rect x="190" y="81" width="260" height="8" rx="4" class="track" />
-    <rect x="190" y="81" width="226.1" height="8" rx="4" class="bar" />
-    <text x="536" y="92" text-anchor="end" class="stats">28 hrs 56 mins · 87.0%</text>
+    <rect x="190" y="81" width="226.4" height="8" rx="4" class="bar" />
+    <text x="536" y="92" text-anchor="end" class="stats">28 hrs 56 mins · 87.1%</text>
     <text x="24" y="124" class="language">Markdown</text>
     <rect x="190" y="113" width="260" height="8" rx="4" class="track" />
     <rect x="190" y="113" width="20.5" height="8" rx="4" class="bar" />
@@ -27,7 +27,7 @@
     <text x="24" y="188" class="language">Other</text>
     <rect x="190" y="177" width="260" height="8" rx="4" class="track" />
     <rect x="190" y="177" width="2.0" height="8" rx="4" class="bar" />
-    <text x="536" y="188" text-anchor="end" class="stats">14 mins · 0.7%</text>
+    <text x="536" y="188" text-anchor="end" class="stats">12 mins · 0.6%</text>
     <text x="24" y="220" class="language">Makefile</text>
     <rect x="190" y="209" width="260" height="8" rx="4" class="track" />
     <rect x="190" y="209" width="2.0" height="8" rx="4" class="bar" />
